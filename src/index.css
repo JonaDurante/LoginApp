@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Force dark mode for native browser widgets */
+  :root {
+    color-scheme: light;
+  }
+  
+  .dark {
+    color-scheme: dark;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: text-blue-600;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #60a5fa transparent;
+  }
+}
+
+@layer components {
+  .text-main {
+    @apply text-gray-700 dark:text-gray-300;
+  }
+  
+  /* Date picker calendar styles */
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    @apply dark:invert dark:brightness-75;
+  }
+  
+  input[type="date"]::-webkit-datetime-edit {
+    @apply text-main;
+  }
+  
+  input[type="date"]::-webkit-datetime-edit-fields-wrapper {
+    @apply text-main;
+  }
+  
+  input[type="date"]::-webkit-datetime-edit-text,
+  input[type="date"]::-webkit-datetime-edit-month-field,
+  input[type="date"]::-webkit-datetime-edit-day-field,
+  input[type="date"]::-webkit-datetime-edit-year-field {
+    @apply text-main;
+  }
+  
+  .bg-background {
+    @apply bg-gray-100 dark:bg-[#17202A];
+  }
+  .tittle-div {
+    @apply justify-center mb-2 inline-flex items-center;
+  }
+  .tittle-text {
+    @apply text-main text-3xl font-bold flex items-center;
+  }
+  .link-style {
+    @apply text-main text-lg hover:text-blue-600 dark:hover:text-blue-400;
+  }
+  .div-nav {
+    @apply hover:border-blue-600 dark:hover:border-blue-400 border-b-2 border-transparent;
+  }
+  .blue-text {
+    @apply text-blue-600 dark:text-blue-400;
+  }
+  .border-blue {
+    @apply border-blue-600 dark:border-blue-400;
+  }
+  .imput-form {
+    @apply w-full px-4 py-2 border border-gray-300 dark:border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-100 dark:bg-gray-900 text-main;
+  }
+  .input-form {
+    @apply w-full px-4 py-2 border border-gray-300 dark:border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-100 dark:bg-gray-900 text-main;
+  }
+  .btn-primary {
+    @apply w-full px-4 py-2 bg-blue-600 dark:bg-blue-500 text-white rounded-lg hover:bg-blue-700 dark:hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors font-semibold;
+  }
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-lg shadow-lg;
+  }
+  .tab-button {
+    @apply px-6 py-3 text-sm font-semibold transition-colors;
+  }
+  .tab-active {
+    @apply text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 dark:border-blue-400;
+  }
+  .tab-inactive {
+    @apply text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400;
+  }
+}
+
+:root {
+  --cursor-normal: url("/cursor-black.png");
+  --cursor-hover: url("/cursor-hover-black.png");
+}
+
+[data-theme="dark"] {
+  --cursor-normal: url("/cursor-white.png");
+  --cursor-hover: url("/cursor-hover-white.png");
+}
+
+body,
+form,
+label {
+  cursor:
+    var(--cursor-normal) 2 2,
+    auto !important;
+}
+
+button,
+a,
+.link-style,
+.div-nav,
+[role="button"],
+input[type="button"],
+input[type="submit"] {
+  cursor:
+    var(--cursor-hover) 12 4,
+    pointer !important;
+}

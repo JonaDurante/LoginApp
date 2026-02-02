@@ -1,0 +1,55 @@
+{
+  "nav": {
+    "login": "Login",
+    "register": "Register",
+    "viewToken": "View Token"
+  },
+  "login": {
+    "title": "Sign In",
+    "username": "Username",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "button": "Sign In",
+    "loading": "Loading...",
+    "success": "Login successful!",
+    "error": "Login failed",
+    "noAccount": "Don't have an account?",
+    "registerLink": "Register here"
+  },
+  "register": {
+    "title": "Create Account",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "birthDate": "Birth Date",
+    "button": "Register",
+    "loading": "Registering...",
+    "success": "Registration successful!",
+    "error": "Registration failed",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in here",
+    "passwordMismatch": "Passwords do not match",
+    "fillAllFields": "Please fill all fields"
+  },
+  "token": {
+    "title": "JWT Token",
+    "encoded": "Encoded Token",
+    "decoded": "Decoded Token",
+    "noToken": "No token available",
+    "loginFirst": "Please sign in first",
+    "copyToken": "Copy Token",
+    "copied": "Copied!",
+    "header": "Header",
+    "payload": "Payload",
+    "signature": "Signature"
+  },
+  "common": {
+    "theme": "Theme",
+    "language": "Language",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode"
+  }
+}
